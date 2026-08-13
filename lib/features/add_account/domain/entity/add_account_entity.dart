@@ -1,0 +1,3 @@
+class AddAccountEntity {
+  const AddAccountEntity();
+}

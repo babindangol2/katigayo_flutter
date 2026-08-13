@@ -1,0 +1,4 @@
+
+class TransactionEntity {
+  const TransactionEntity();
+}

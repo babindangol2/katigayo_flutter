@@ -1,0 +1,14 @@
+version: 1
+
+project:
+  name: speedzcode
+  organization: speedzcode
+  stack: flutter               # flutter | go | etc.
+
+flutter:
+  flutter_version: latest
+  architecture: clean          # clean 
+  state_management: cubit      # riverpod | cubit
+  router: go_router            # go_router
+  networking: dio              # dio | http
+  storage: hive                # shared_preferences | hive

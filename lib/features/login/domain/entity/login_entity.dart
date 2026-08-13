@@ -1,0 +1,4 @@
+
+class LoginEntity {
+  const LoginEntity();
+}
